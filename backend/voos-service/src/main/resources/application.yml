@@ -1,0 +1,36 @@
+spring:
+  application:
+    name: voos-service
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    hikari:
+      maximum-pool-size: ${DB_POOL_SIZE_PER_SERVICE:3}
+      minimum-idle: 1
+      connection-timeout: 20000
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        default_schema: ${VOOS_DB_SCHEMA:mv_voos}
+  flyway:
+    enabled: true
+    default-schema: ${VOOS_DB_SCHEMA:mv_voos}
+    schemas: ${VOOS_DB_SCHEMA:mv_voos}
+    create-schemas: true
+  jackson:
+    deserialization:
+      fail-on-unknown-properties: true
+server:
+  port: ${VOOS_PORT:8083}
+  error:
+    include-message: never
+    include-stacktrace: never
+app:
+  internal-token: ${INTERNAL_TOKEN}
+  cors:
+    origins: ${CORS_ORIGINS:http://localhost:3000}
+

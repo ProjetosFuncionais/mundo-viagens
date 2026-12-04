@@ -12,10 +12,13 @@
     "api:dev": "node --env-file-if-exists=.env scripts/backend.mjs dev",
     "api:test": "node scripts/backend.mjs test",
     "api:build": "node scripts/backend.mjs package",
+    "api:e2e": "node scripts/backend.mjs e2e",
+    "dev:all": "node --env-file-if-exists=.env scripts/backend.mjs dev --frontend",
     "test": "node --import tsx --test tests/*.test.ts",
     "setup": "node scripts/setup.mjs"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.57.0",
     "clsx": "^2.1.1",
     "date-fns": "^4.4.0",
     "lucide-react": "^0.546.0",

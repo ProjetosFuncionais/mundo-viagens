@@ -3,8 +3,10 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
+import { useEffect, useState } from 'react';
 import { BrowserRouter, Routes, Route, Navigate, Link, useLocation } from 'react-router-dom';
 import { AuthProvider, useAuth } from './lib/auth';
+import { supabase } from './utils/supabase';
 import Layout from './components/Layout';
 
 // Pages
@@ -20,6 +22,32 @@ import AdminDashboard from './pages/admin/Dashboard';
 import AdminReservations from './pages/admin/Reservations';
 import AdminCustomers from './pages/admin/Customers';
 import AdminHotels from './pages/admin/Hotels';
+
+type Todo = { id: string | number; name: string };
+
+function SupabaseTodosLoader() {
+  const [todos, setTodos] = useState<Todo[]>([]);
+
+  useEffect(() => {
+    async function getTodos() {
+      const { data } = await supabase.from('todos').select('id, name');
+
+      if (data) {
+        setTodos(data);
+      }
+    }
+
+    void getTodos();
+  }, []);
+
+  if (!todos.length) return null;
+
+  return (
+    <ul className="sr-only" aria-hidden="true">
+      {todos.map(todo => <li key={todo.id}>{todo.name}</li>)}
+    </ul>
+  );
+}
 
 function ProtectedRoute({ children, requireAdmin = false }: { children: React.ReactNode, requireAdmin?: boolean }) {
   const { user, profile, loading } = useAuth();
@@ -39,6 +67,7 @@ function ProtectedRoute({ children, requireAdmin = false }: { children: React.Re
 export default function App() {
   return (
     <AuthProvider>
+      <SupabaseTodosLoader />
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Layout />}>

@@ -1,13 +1,33 @@
+# Sobe os 4 microsserviços, cada um em sua porta. Todos usam o mesmo banco do Supabase, com um schema por serviço.
+x-common-env: &common-env
+  DB_URL: ${DB_URL:?Defina a URL JDBC do Supabase no .env}
+  DB_USERNAME: ${DB_USERNAME:?Defina o usuário do banco no .env}
+  DB_PASSWORD: ${DB_PASSWORD:?Defina a senha do banco no .env}
+  DB_POOL_SIZE_PER_SERVICE: ${DB_POOL_SIZE_PER_SERVICE:-3}
+  JWT_SECRET: ${JWT_SECRET:?Defina JWT_SECRET no .env}
+  INTERNAL_TOKEN: ${INTERNAL_TOKEN:?Defina INTERNAL_TOKEN no .env}
+  CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:3000}
+  # Dentro da rede do Compose, cada serviço é encontrado pelo nome.
+  USUARIOS_SERVICE_URL: http://usuarios:8081
+  HOTEIS_SERVICE_URL: http://hoteis:8082
+  VOOS_SERVICE_URL: http://voos:8083
+
 services:
-  api:
-    build: ./backend
-    environment:
-      DB_URL: ${DB_URL:?Defina a URL JDBC do Supabase no .env}
-      DB_USERNAME: ${DB_USERNAME:?Defina o usuário do banco no .env}
-      DB_PASSWORD: ${DB_PASSWORD:?Defina a senha do banco no .env}
-      DB_SCHEMA: ${DB_SCHEMA:-mundo_viagens}
-      DB_POOL_SIZE: ${DB_POOL_SIZE:-5}
-      JWT_SECRET: ${JWT_SECRET:?Defina JWT_SECRET no .env}
-      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:3000}
-    ports:
-      - "8080:8080"
+  usuarios:
+    build: ./backend/usuarios-service
+    environment: { <<: *common-env, USUARIOS_PORT: 8081 }
+    ports: ["8081:8081"]
+  hoteis:
+    build: ./backend/hoteis-service
+    environment: { <<: *common-env, HOTEIS_PORT: 8082 }
+    ports: ["8082:8082"]
+    depends_on: [usuarios]
+  voos:
+    build: ./backend/voos-service
+    environment: { <<: *common-env, VOOS_PORT: 8083 }
+    ports: ["8083:8083"]
+  reservas:
+    build: ./backend/reservas-service
+    environment: { <<: *common-env, RESERVAS_PORT: 8084 }
+    ports: ["8084:8084"]
+    depends_on: [usuarios, hoteis, voos]

@@ -1,0 +1,1 @@
+{"nodes": [{"id": "pkg_br_com_mundoviagens_mundo_viagens_microsservicos", "label": "br.com.mundoviagens:mundo-viagens-microsservicos", "file_type": "code", "type": "package", "ecosystem": "maven", "source_file": "backend/pom.xml", "source_location": "L1", "version": "1.0.0"}], "edges": []}

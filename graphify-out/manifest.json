@@ -1,0 +1,710 @@
+{
+  "backend/hoteis-service/pom.xml": {
+    "mtime": 1796418091.1877007,
+    "seen": 1796419018.081633,
+    "ast_hash": "75c4430cd07624fe68573d423be5f97d",
+    "semantic_hash": ""
+  },
+  "backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/HoteisApplication.java": {
+    "mtime": 1796418341.6944902,
+    "seen": 1796419018.0816388,
+    "ast_hash": "bb5645550cd0efaec619f00a3295ea75",
+    "semantic_hash": ""
+  },
+  "backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/client/ServiceClient.java": {
+    "mtime": 1796418384.9388034,
+    "seen": 1796419018.081641,
+    "ast_hash": "40900fc81d13d6629f741698baf466c3",
+    "semantic_hash": ""
+  },
+  "backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/client/UsuariosClient.java": {
+    "mtime": 1796418384.943416,
+    "seen": 1796419018.081643,
+    "ast_hash": "695d5c15d005af4d62c126b9e6e422c8",
+    "semantic_hash": ""
+  },
+  "backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/domain/Hotel.java": {
+    "mtime": 1796418341.6987855,
+    "seen": 1796419018.081644,
+    "ast_hash": "baa44e0d7cffbda233048f6650ea8229",
+    "semantic_hash": ""
+  },
+  "backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/domain/Ocupacao.java": {
+    "mtime": 1796418341.7043505,
+    "seen": 1796419018.081645,
+    "ast_hash": "43088bebcad14244d4266133439fbdae",
+    "semantic_hash": ""
+  },
+  "backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/repository/HotelRepository.java": {
+    "mtime": 1796418341.7084587,
+    "seen": 1796419018.0816472,
+    "ast_hash": "b2edef1ea4abdb5f1927170ac33aca0a",
+    "semantic_hash": ""
+  },
+  "backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/repository/OcupacaoRepository.java": {
+    "mtime": 1796418341.712262,
+    "seen": 1796419018.081648,
+    "ast_hash": "cdc82f8222f02c32e4eca3d04e3812af",
+    "semantic_hash": ""
+  },
+  "backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/security/CurrentUserFilter.java": {
+    "mtime": 1796418384.9483242,
+    "seen": 1796419018.0816488,
+    "ast_hash": "71c312c8e4b136b9eab1560d84ba442d",
+    "semantic_hash": ""
+  },
+  "backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/security/InternalToken.java": {
+    "mtime": 1796418341.683391,
+    "seen": 1796419018.08165,
+    "ast_hash": "445ea6903d3799ef02a991c04dc63f1d",
+    "semantic_hash": ""
+  },
+  "backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/security/SecurityConfig.java": {
+    "mtime": 1796418384.9543138,
+    "seen": 1796419018.081651,
+    "ast_hash": "f83913ee8a6382b449608ed2cb397942",
+    "semantic_hash": ""
+  },
+  "backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/service/CityNames.java": {
+    "mtime": 1796418341.7159696,
+    "seen": 1796419018.081652,
+    "ast_hash": "15739cbcf5c8cfe3c4979b5b7ac7c63f",
+    "semantic_hash": ""
+  },
+  "backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/service/HotelService.java": {
+    "mtime": 1796418341.721183,
+    "seen": 1796419018.0816529,
+    "ast_hash": "62d7afa283cbcd03e050fcc516c8fcf8",
+    "semantic_hash": ""
+  },
+  "backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/web/ApiExceptionHandler.java": {
+    "mtime": 1796418341.688044,
+    "seen": 1796419018.081654,
+    "ast_hash": "7a45f3e0c4acc9689c037afd898c9360",
+    "semantic_hash": ""
+  },
+  "backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/web/Dtos.java": {
+    "mtime": 1796418341.7250848,
+    "seen": 1796419018.081656,
+    "ast_hash": "b5be9e9673c2423d09f75a186b9433e0",
+    "semantic_hash": ""
+  },
+  "backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/web/HotelController.java": {
+    "mtime": 1796418341.728478,
+    "seen": 1796419018.0816572,
+    "ast_hash": "ade3e1d4fbc84cb48e779c9ceca15749",
+    "semantic_hash": ""
+  },
+  "backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/web/InternalHotelController.java": {
+    "mtime": 1796418341.7316272,
+    "seen": 1796419018.0816581,
+    "ast_hash": "b3e663b96fc37c233e8c9f96785f96be",
+    "semantic_hash": ""
+  },
+  "backend/hoteis-service/src/test/java/br/com/mundoviagens/hoteis/HoteisApiTest.java": {
+    "mtime": 1796418448.1611874,
+    "seen": 1796419018.0816588,
+    "ast_hash": "cf16f0fbc9e5951a4e742fc1fece773d",
+    "semantic_hash": ""
+  },
+  "backend/mvnw": {
+    "mtime": 1757348468.0,
+    "seen": 1796419018.0816598,
+    "ast_hash": "ab50dd89da7da2346b28003352eeeeeb",
+    "semantic_hash": ""
+  },
+  "backend/pom.xml": {
+    "mtime": 1796418091.176354,
+    "seen": 1796419018.081661,
+    "ast_hash": "9120a462ef1a156c10ba117359724c9b",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/pom.xml": {
+    "mtime": 1796418091.1970353,
+    "seen": 1796419018.081662,
+    "ast_hash": "5d6b616962376334b724c3c63c7347dd",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/src/main/java/br/com/mundoviagens/reservas/ReservasApplication.java": {
+    "mtime": 1796418523.8462176,
+    "seen": 1796419018.081663,
+    "ast_hash": "3e910a58579520899279ea43c50bbe4e",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/src/main/java/br/com/mundoviagens/reservas/client/HoteisClient.java": {
+    "mtime": 1796418574.4352794,
+    "seen": 1796419018.081665,
+    "ast_hash": "2e4ff58778854f85051c518537f4f879",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/src/main/java/br/com/mundoviagens/reservas/client/ServiceClient.java": {
+    "mtime": 1796418574.420919,
+    "seen": 1796419018.081666,
+    "ast_hash": "0d91b3e72d7a8d20ea96145748d48092",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/src/main/java/br/com/mundoviagens/reservas/client/UsuariosClient.java": {
+    "mtime": 1796418574.4257903,
+    "seen": 1796419018.0816672,
+    "ast_hash": "a41d8b52eb53f68cb7d00451316e1805",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/src/main/java/br/com/mundoviagens/reservas/client/VoosClient.java": {
+    "mtime": 1796418574.43055,
+    "seen": 1796419018.0816681,
+    "ast_hash": "43e9d3b4125e9c0db609da2d1145e17d",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/src/main/java/br/com/mundoviagens/reservas/domain/Cancelamento.java": {
+    "mtime": 1796418523.871551,
+    "seen": 1796419018.081669,
+    "ast_hash": "11a751b42d4b27d8df8d5a08659861d5",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/src/main/java/br/com/mundoviagens/reservas/domain/FlightDetails.java": {
+    "mtime": 1796418523.8590314,
+    "seen": 1796419018.0816698,
+    "ast_hash": "fa6648a4ac7e272753cf13f14d188eca",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/src/main/java/br/com/mundoviagens/reservas/domain/HotelDetails.java": {
+    "mtime": 1796418523.8628027,
+    "seen": 1796419018.081671,
+    "ast_hash": "80a6d43884c8f174ac4510fd5ad75664",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/src/main/java/br/com/mundoviagens/reservas/domain/PaymentMethod.java": {
+    "mtime": 1796418523.8501348,
+    "seen": 1796419018.081672,
+    "ast_hash": "05dc1d865dee303c211a9da6bf7c466f",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/src/main/java/br/com/mundoviagens/reservas/domain/Reserva.java": {
+    "mtime": 1796418523.8661587,
+    "seen": 1796419018.081673,
+    "ast_hash": "181c2b61a445b23978a9abe9a34c0753",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/src/main/java/br/com/mundoviagens/reservas/domain/ReservaStatus.java": {
+    "mtime": 1796418523.8551342,
+    "seen": 1796419018.081674,
+    "ast_hash": "e49faab7fbf75889da6515a6b128901d",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/src/main/java/br/com/mundoviagens/reservas/domain/UsuarioLock.java": {
+    "mtime": 1796418523.875144,
+    "seen": 1796419018.081675,
+    "ast_hash": "f2b1664aefeb7f0a1ac3357d517c14cd",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/src/main/java/br/com/mundoviagens/reservas/repository/CancelamentoRepository.java": {
+    "mtime": 1796418523.8821604,
+    "seen": 1796419018.081677,
+    "ast_hash": "4eb1fcd4eec4f9b02cbae6bb6a6f4d6e",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/src/main/java/br/com/mundoviagens/reservas/repository/ReservaRepository.java": {
+    "mtime": 1796418523.8786547,
+    "seen": 1796419018.0816782,
+    "ast_hash": "90a1f28f4fa973bdd9a54c2c091478c1",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/src/main/java/br/com/mundoviagens/reservas/repository/UsuarioLockRepository.java": {
+    "mtime": 1796418523.885826,
+    "seen": 1796419018.081679,
+    "ast_hash": "c5a05d69f5924e393f422ecebbdbc109",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/src/main/java/br/com/mundoviagens/reservas/security/CurrentUserFilter.java": {
+    "mtime": 1796418523.8250089,
+    "seen": 1796419018.0816798,
+    "ast_hash": "15da464837fca5017547978259ce28a7",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/src/main/java/br/com/mundoviagens/reservas/security/InternalToken.java": {
+    "mtime": 1796418529.8210585,
+    "seen": 1796419018.081681,
+    "ast_hash": "57bb43ff606d41db93c1b72e2c425424",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/src/main/java/br/com/mundoviagens/reservas/security/SecurityConfig.java": {
+    "mtime": 1796418529.809313,
+    "seen": 1796419018.081682,
+    "ast_hash": "fcfe15a4be89c93404c2e583953965e6",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/src/main/java/br/com/mundoviagens/reservas/service/ReservaService.java": {
+    "mtime": 1796418574.44812,
+    "seen": 1796419018.081683,
+    "ast_hash": "d157a50e2ce8025e03b21071700a3c6c",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/src/main/java/br/com/mundoviagens/reservas/web/ApiExceptionHandler.java": {
+    "mtime": 1796418523.8361704,
+    "seen": 1796419018.0816839,
+    "ast_hash": "e55d1361666109b2858679d306570d41",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/src/main/java/br/com/mundoviagens/reservas/web/Dtos.java": {
+    "mtime": 1796418574.4392502,
+    "seen": 1796419018.081685,
+    "ast_hash": "f250649ab71bd68a2657352c351ab922",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/src/main/java/br/com/mundoviagens/reservas/web/ReservaController.java": {
+    "mtime": 1796418574.443318,
+    "seen": 1796419018.081686,
+    "ast_hash": "d74a61c94ecf45ad243f012698be1a18",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/src/test/java/br/com/mundoviagens/reservas/ReservasApiTest.java": {
+    "mtime": 1796418637.9198837,
+    "seen": 1796419018.0816882,
+    "ast_hash": "c5ce88129133415b207721f6accf8a80",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/src/test/java/br/com/mundoviagens/reservas/ServiceClientTest.java": {
+    "mtime": 1796418650.3734956,
+    "seen": 1796419018.0816891,
+    "ast_hash": "382728ba8ae59f45df66f77a78f7ae9d",
+    "semantic_hash": ""
+  },
+  "backend/usuarios-service/pom.xml": {
+    "mtime": 1796418091.1813807,
+    "seen": 1796419018.08169,
+    "ast_hash": "bd177df85b4013204e37e57934f63f1c",
+    "semantic_hash": ""
+  },
+  "backend/usuarios-service/src/main/java/br/com/mundoviagens/usuarios/UsuariosApplication.java": {
+    "mtime": 1796418153.8994055,
+    "seen": 1796419018.0816908,
+    "ast_hash": "711f8d3c490923d455e3bf0e1ee0de9c",
+    "semantic_hash": ""
+  },
+  "backend/usuarios-service/src/main/java/br/com/mundoviagens/usuarios/domain/Role.java": {
+    "mtime": 1796418153.9061537,
+    "seen": 1796419018.081692,
+    "ast_hash": "1a9c56534e7becedfaf19d20e84c8e3d",
+    "semantic_hash": ""
+  },
+  "backend/usuarios-service/src/main/java/br/com/mundoviagens/usuarios/domain/User.java": {
+    "mtime": 1796418153.911001,
+    "seen": 1796419018.081694,
+    "ast_hash": "4cd79e70b87afe13ecfc7c59a8b594c0",
+    "semantic_hash": ""
+  },
+  "backend/usuarios-service/src/main/java/br/com/mundoviagens/usuarios/repository/UserRepository.java": {
+    "mtime": 1796418153.9158654,
+    "seen": 1796419018.081695,
+    "ast_hash": "ef5d28a0102a1ed383027f14c93e81fd",
+    "semantic_hash": ""
+  },
+  "backend/usuarios-service/src/main/java/br/com/mundoviagens/usuarios/security/InternalToken.java": {
+    "mtime": 1796418153.9196932,
+    "seen": 1796419018.081696,
+    "ast_hash": "acb34f9e5fc6f525824e22c28ae957b6",
+    "semantic_hash": ""
+  },
+  "backend/usuarios-service/src/main/java/br/com/mundoviagens/usuarios/security/SecurityConfig.java": {
+    "mtime": 1796418153.923824,
+    "seen": 1796419018.081697,
+    "ast_hash": "cabd65914473e7d218f430884face774",
+    "semantic_hash": ""
+  },
+  "backend/usuarios-service/src/main/java/br/com/mundoviagens/usuarios/service/AuthService.java": {
+    "mtime": 1796418153.928761,
+    "seen": 1796419018.081698,
+    "ast_hash": "257a5e5d17f2d23436faf339cddd2281",
+    "semantic_hash": ""
+  },
+  "backend/usuarios-service/src/main/java/br/com/mundoviagens/usuarios/service/UserService.java": {
+    "mtime": 1796418153.9325783,
+    "seen": 1796419018.0816991,
+    "ast_hash": "3f43cd491949d7453ef3ff4444039f2a",
+    "semantic_hash": ""
+  },
+  "backend/usuarios-service/src/main/java/br/com/mundoviagens/usuarios/web/ApiExceptionHandler.java": {
+    "mtime": 1796418153.9391177,
+    "seen": 1796419018.0817,
+    "ast_hash": "f105d706a63a43db2a089cc9b6e32110",
+    "semantic_hash": ""
+  },
+  "backend/usuarios-service/src/main/java/br/com/mundoviagens/usuarios/web/AuthController.java": {
+    "mtime": 1796418153.94299,
+    "seen": 1796419018.081701,
+    "ast_hash": "92e50ae68eac22144079e47feb266515",
+    "semantic_hash": ""
+  },
+  "backend/usuarios-service/src/main/java/br/com/mundoviagens/usuarios/web/Dtos.java": {
+    "mtime": 1796418153.935893,
+    "seen": 1796419018.081702,
+    "ast_hash": "219aab39a119c3f6d99ee86cd0637b15",
+    "semantic_hash": ""
+  },
+  "backend/usuarios-service/src/main/java/br/com/mundoviagens/usuarios/web/InternalUserController.java": {
+    "mtime": 1796418153.951509,
+    "seen": 1796419018.081703,
+    "ast_hash": "6e0a44063921181d4197e9659fe4acc7",
+    "semantic_hash": ""
+  },
+  "backend/usuarios-service/src/main/java/br/com/mundoviagens/usuarios/web/UserController.java": {
+    "mtime": 1796418153.947714,
+    "seen": 1796419018.0817049,
+    "ast_hash": "e78ee484d7c9868ad39371e6884398b1",
+    "semantic_hash": ""
+  },
+  "backend/usuarios-service/src/test/java/br/com/mundoviagens/usuarios/UsuariosApiTest.java": {
+    "mtime": 1796418193.7465181,
+    "seen": 1796419018.081706,
+    "ast_hash": "c8bd731e1802c682b8ce665869a80a9d",
+    "semantic_hash": ""
+  },
+  "backend/voos-service/pom.xml": {
+    "mtime": 1796418091.1929822,
+    "seen": 1796419018.081707,
+    "ast_hash": "2a0ef596411bcc5dde9d4ee7818c9eb6",
+    "semantic_hash": ""
+  },
+  "backend/voos-service/src/main/java/br/com/mundoviagens/voos/VoosApplication.java": {
+    "mtime": 1796418251.1040773,
+    "seen": 1796419018.081708,
+    "ast_hash": "3f0daa8a61039deade11cb2100bc228b",
+    "semantic_hash": ""
+  },
+  "backend/voos-service/src/main/java/br/com/mundoviagens/voos/domain/AssentoReservado.java": {
+    "mtime": 1796418251.1139474,
+    "seen": 1796419018.0817091,
+    "ast_hash": "3b0202bc6f8961b5ade787a22d6b23d5",
+    "semantic_hash": ""
+  },
+  "backend/voos-service/src/main/java/br/com/mundoviagens/voos/domain/FlightRoute.java": {
+    "mtime": 1796418251.1078517,
+    "seen": 1796419018.08171,
+    "ast_hash": "c5efa5398f167edb40ead15c013e0397",
+    "semantic_hash": ""
+  },
+  "backend/voos-service/src/main/java/br/com/mundoviagens/voos/repository/AssentoRepository.java": {
+    "mtime": 1796418251.1212473,
+    "seen": 1796419018.081711,
+    "ast_hash": "3961e2da3c9085a59333d4a1a94ac4ca",
+    "semantic_hash": ""
+  },
+  "backend/voos-service/src/main/java/br/com/mundoviagens/voos/repository/FlightRouteRepository.java": {
+    "mtime": 1796418251.1176412,
+    "seen": 1796419018.0817122,
+    "ast_hash": "8a8befcf80e31a190f15a51090153343",
+    "semantic_hash": ""
+  },
+  "backend/voos-service/src/main/java/br/com/mundoviagens/voos/security/InternalToken.java": {
+    "mtime": 1796418251.0921698,
+    "seen": 1796419018.081713,
+    "ast_hash": "c21b308a8de61477545aedf3c7a3de17",
+    "semantic_hash": ""
+  },
+  "backend/voos-service/src/main/java/br/com/mundoviagens/voos/security/SecurityConfig.java": {
+    "mtime": 1796418251.1379058,
+    "seen": 1796419018.081714,
+    "ast_hash": "740eac98163d28f70fa2bfe1f8fda09c",
+    "semantic_hash": ""
+  },
+  "backend/voos-service/src/main/java/br/com/mundoviagens/voos/service/FlightService.java": {
+    "mtime": 1796418251.1251965,
+    "seen": 1796419018.0817149,
+    "ast_hash": "e5b49123be376eb9669d7fcaa49a9845",
+    "semantic_hash": ""
+  },
+  "backend/voos-service/src/main/java/br/com/mundoviagens/voos/web/ApiExceptionHandler.java": {
+    "mtime": 1796418251.0994346,
+    "seen": 1796419018.081716,
+    "ast_hash": "9d3b66ac4c3d3d0e0ecd96e5fca33df9",
+    "semantic_hash": ""
+  },
+  "backend/voos-service/src/main/java/br/com/mundoviagens/voos/web/FlightController.java": {
+    "mtime": 1796418251.1304615,
+    "seen": 1796419018.081717,
+    "ast_hash": "a394879812a2ddff2881240f424a833b",
+    "semantic_hash": ""
+  },
+  "backend/voos-service/src/main/java/br/com/mundoviagens/voos/web/InternalFlightController.java": {
+    "mtime": 1796418251.1338756,
+    "seen": 1796419018.081718,
+    "ast_hash": "2db2a9cc52fb92d7f3ed959c840ab542",
+    "semantic_hash": ""
+  },
+  "backend/voos-service/src/test/java/br/com/mundoviagens/voos/VoosApiTest.java": {
+    "mtime": 1796418271.2110953,
+    "seen": 1796419018.08172,
+    "ast_hash": "3c0724a1929d5cf2890f51932d527478",
+    "semantic_hash": ""
+  },
+  "metadata.json": {
+    "mtime": 1789617828.0,
+    "seen": 1796419018.081721,
+    "ast_hash": "2444b53c84d88e16429ce457efddc5d1",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1796418768.9334326,
+    "seen": 1796419018.081722,
+    "ast_hash": "e3a03660645113c227aaa53d562dff8f",
+    "semantic_hash": ""
+  },
+  "scripts/backend.mjs": {
+    "mtime": 1796418802.2024934,
+    "seen": 1796419018.081723,
+    "ast_hash": "97e83f87f72d7f244109390a6f7c6e1a",
+    "semantic_hash": ""
+  },
+  "scripts/setup.mjs": {
+    "mtime": 1796418863.8969374,
+    "seen": 1796419018.081724,
+    "ast_hash": "5f0b7d146e8c2cdf706de39f90c2624b",
+    "semantic_hash": ""
+  },
+  "src/App.tsx": {
+    "mtime": 1790209509.9895017,
+    "seen": 1796419018.081725,
+    "ast_hash": "de6d13c774d24013b56c9ecc11a48e5a",
+    "semantic_hash": ""
+  },
+  "src/components/Layout.tsx": {
+    "mtime": 1789683824.7996402,
+    "seen": 1796419018.0817258,
+    "ast_hash": "fa7d5cb4ab058bb413e0f49cf200b579",
+    "semantic_hash": ""
+  },
+  "src/components/ui/button.tsx": {
+    "mtime": 1789617828.0,
+    "seen": 1796419018.081727,
+    "ast_hash": "8d62edc9a0d45277256d398eafb342df",
+    "semantic_hash": ""
+  },
+  "src/components/ui/input.tsx": {
+    "mtime": 1789617828.0,
+    "seen": 1796419018.081728,
+    "ast_hash": "524b01d6c5fd8996319721c8eede18ef",
+    "semantic_hash": ""
+  },
+  "src/components/ui/label.tsx": {
+    "mtime": 1789617828.0,
+    "seen": 1796419018.081729,
+    "ast_hash": "1d16d933542649bfc1304d22c4b6f63c",
+    "semantic_hash": ""
+  },
+  "src/lib/api.ts": {
+    "mtime": 1789683824.6835093,
+    "seen": 1796419018.0817301,
+    "ast_hash": "13124b7326117514cfcb284ed8e72731",
+    "semantic_hash": ""
+  },
+  "src/lib/auth.tsx": {
+    "mtime": 1789607655.9987056,
+    "seen": 1796419018.081731,
+    "ast_hash": "8d5179024e58b4107378f32c59b4729b",
+    "semantic_hash": ""
+  },
+  "src/lib/navigation.ts": {
+    "mtime": 1789683782.287899,
+    "seen": 1796419018.0817332,
+    "ast_hash": "8ebefbff4b2c76d7f4c9695d6150d0b2",
+    "semantic_hash": ""
+  },
+  "src/lib/services.ts": {
+    "mtime": 1789607655.998526,
+    "seen": 1796419018.081734,
+    "ast_hash": "37cd46186d36386c888b44513497809f",
+    "semantic_hash": ""
+  },
+  "src/lib/skyhigh.ts": {
+    "mtime": 1789607655.9988866,
+    "seen": 1796419018.0817358,
+    "ast_hash": "e83682265c0606374a1b34377dd4478f",
+    "semantic_hash": ""
+  },
+  "src/lib/utils.ts": {
+    "mtime": 1789617828.0,
+    "seen": 1796419018.081737,
+    "ast_hash": "5a6fd53fdcf2be529e9cc0b718fde352",
+    "semantic_hash": ""
+  },
+  "src/main.tsx": {
+    "mtime": 1789617828.0,
+    "seen": 1796419018.081738,
+    "ast_hash": "2b36426d5ad7e08ef79746aa524f4fb7",
+    "semantic_hash": ""
+  },
+  "src/pages/Checkout.tsx": {
+    "mtime": 1789683782.2909746,
+    "seen": 1796419018.081739,
+    "ast_hash": "7cb5b2e7249107c89c7abf0c69ac48d7",
+    "semantic_hash": ""
+  },
+  "src/pages/Home.tsx": {
+    "mtime": 1789683782.2901049,
+    "seen": 1796419018.0817401,
+    "ast_hash": "b7acaad9292698a0ad8c465b355164ef",
+    "semantic_hash": ""
+  },
+  "src/pages/Login.tsx": {
+    "mtime": 1789683782.2886543,
+    "seen": 1796419018.081741,
+    "ast_hash": "6e5c86c0e66a3b659115da6e43130ed1",
+    "semantic_hash": ""
+  },
+  "src/pages/Profile.tsx": {
+    "mtime": 1789607656.0016465,
+    "seen": 1796419018.081743,
+    "ast_hash": "33d6e6ff6a68e038b4296022c9f739f0",
+    "semantic_hash": ""
+  },
+  "src/pages/Register.tsx": {
+    "mtime": 1789683782.2893133,
+    "seen": 1796419018.081744,
+    "ast_hash": "be1b046cbe36e50dbdb1e3b5a4582b46",
+    "semantic_hash": ""
+  },
+  "src/pages/admin/AdminLayout.tsx": {
+    "mtime": 1789617828.0,
+    "seen": 1796419018.081745,
+    "ast_hash": "10520a7b049e501a4029afc5184d88b4",
+    "semantic_hash": ""
+  },
+  "src/pages/admin/Customers.tsx": {
+    "mtime": 1789683824.7993531,
+    "seen": 1796419018.0817459,
+    "ast_hash": "1e432bd00edd27a1f04e647cbfa8b65e",
+    "semantic_hash": ""
+  },
+  "src/pages/admin/Dashboard.tsx": {
+    "mtime": 1789607716.9952772,
+    "seen": 1796419018.081747,
+    "ast_hash": "b59555bbb29a5f489d585679e3d95ae0",
+    "semantic_hash": ""
+  },
+  "src/pages/admin/Hotels.tsx": {
+    "mtime": 1789683824.7984734,
+    "seen": 1796419018.081748,
+    "ast_hash": "cc9afd2580a2752dc72abc755d91a4ed",
+    "semantic_hash": ""
+  },
+  "src/pages/admin/Reservations.tsx": {
+    "mtime": 1789683824.7991042,
+    "seen": 1796419018.081749,
+    "ast_hash": "980d279021a3cc5cdfa96aeb3e058f93",
+    "semantic_hash": ""
+  },
+  "src/utils/supabase.ts": {
+    "mtime": 1790209509.9895384,
+    "seen": 1796419018.08175,
+    "ast_hash": "5f269f18e58f06ff0e6d210107c2a52c",
+    "semantic_hash": ""
+  },
+  "src/vite-env.d.ts": {
+    "mtime": 1789607655.9983501,
+    "seen": 1796419018.081751,
+    "ast_hash": "0352474ba2918efe13895edbc3780d94",
+    "semantic_hash": ""
+  },
+  "tests/api.test.ts": {
+    "mtime": 1789683955.8382068,
+    "seen": 1796419018.081752,
+    "ast_hash": "b64b53977644d656dd5c5495d6330328",
+    "semantic_hash": ""
+  },
+  "tests/e2e/microsservicos.e2e.test.ts": {
+    "mtime": 1796418759.9946334,
+    "seen": 1796419018.081753,
+    "ast_hash": "de66074982838ba605dfd0b455046e34",
+    "semantic_hash": ""
+  },
+  "tests/navigation.test.ts": {
+    "mtime": 1789683955.8376677,
+    "seen": 1796419018.0817542,
+    "ast_hash": "32654504fd1b1550835e2d2dffbb575b",
+    "semantic_hash": ""
+  },
+  "tsconfig.json": {
+    "mtime": 1789683663.3088524,
+    "seen": 1796419018.081755,
+    "ast_hash": "aeb9ffa14b6d68f726825aab29554533",
+    "semantic_hash": ""
+  },
+  "vite.config.ts": {
+    "mtime": 1796418845.3472683,
+    "seen": 1796419018.0817568,
+    "ast_hash": "444c267e33e1ca8b74838406fdbaeee9",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796419009.6755416,
+    "seen": 1796419018.081758,
+    "ast_hash": "611df7bffad15354a605d9302ad32808",
+    "semantic_hash": ""
+  },
+  "backend/hoteis-service/src/main/resources/application.yml": {
+    "mtime": 1796418168.7722287,
+    "seen": 1796419018.081759,
+    "ast_hash": "4fd58fcf9944e33267d8015e7f74f8f8",
+    "semantic_hash": ""
+  },
+  "backend/hoteis-service/src/test/resources/application-test.yml": {
+    "mtime": 1796418168.794151,
+    "seen": 1796419018.08176,
+    "ast_hash": "7558c62c064aa5f1b299b6e7a3ae5844",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/src/main/resources/application.yml": {
+    "mtime": 1796418168.7810638,
+    "seen": 1796419018.0817611,
+    "ast_hash": "f0567a13e36de89534a3d8258c28c572",
+    "semantic_hash": ""
+  },
+  "backend/reservas-service/src/test/resources/application-test.yml": {
+    "mtime": 1796418168.804414,
+    "seen": 1796419018.081762,
+    "ast_hash": "55beb67c710ea228c73d3a0a2de9da0f",
+    "semantic_hash": ""
+  },
+  "backend/usuarios-service/src/main/resources/application.yml": {
+    "mtime": 1796418168.767566,
+    "seen": 1796419018.081763,
+    "ast_hash": "9be10a7e3a2695aa52c277d8665e118a",
+    "semantic_hash": ""
+  },
+  "backend/usuarios-service/src/test/resources/application-e2e.yml": {
+    "mtime": 1796418709.3987505,
+    "seen": 1796419018.081764,
+    "ast_hash": "c92fa9d39009aabf600766e33d15a347",
+    "semantic_hash": ""
+  },
+  "backend/usuarios-service/src/test/resources/application-test.yml": {
+    "mtime": 1796418168.789557,
+    "seen": 1796419018.0817652,
+    "ast_hash": "abf47b8eddcce430a924409eb7058359",
+    "semantic_hash": ""
+  },
+  "backend/voos-service/src/main/resources/application.yml": {
+    "mtime": 1796418168.7767682,
+    "seen": 1796419018.081766,
+    "ast_hash": "fe9def474739d90c2c56ca9b88954643",
+    "semantic_hash": ""
+  },
+  "backend/voos-service/src/test/resources/application-test.yml": {
+    "mtime": 1796418168.7980494,
+    "seen": 1796419018.0817668,
+    "ast_hash": "44a7cace61bf2e86abd90f248ffe099e",
+    "semantic_hash": ""
+  },
+  "compose.yaml": {
+    "mtime": 1796418846.1754813,
+    "seen": 1796419018.081769,
+    "ast_hash": "7ef5a752364891bfe0af64da6ab7c3ae",
+    "semantic_hash": ""
+  },
+  "index.html": {
+    "mtime": 1789683608.6360123,
+    "seen": 1796419018.08177,
+    "ast_hash": "067e142fdff5e86fc58edb0ee721a62f",
+    "semantic_hash": ""
+  }
+}

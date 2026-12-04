@@ -1,0 +1,41 @@
+spring:
+  application:
+    name: reservas-service
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    hikari:
+      maximum-pool-size: ${DB_POOL_SIZE_PER_SERVICE:3}
+      minimum-idle: 1
+      connection-timeout: 20000
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        default_schema: ${RESERVAS_DB_SCHEMA:mv_reservas}
+  flyway:
+    enabled: true
+    default-schema: ${RESERVAS_DB_SCHEMA:mv_reservas}
+    schemas: ${RESERVAS_DB_SCHEMA:mv_reservas}
+    create-schemas: true
+  jackson:
+    deserialization:
+      fail-on-unknown-properties: true
+server:
+  port: ${RESERVAS_PORT:8084}
+  error:
+    include-message: never
+    include-stacktrace: never
+app:
+  internal-token: ${INTERNAL_TOKEN}
+  cors:
+    origins: ${CORS_ORIGINS:http://localhost:3000}
+  jwt:
+    secret: ${JWT_SECRET}
+  services:
+    usuarios: ${USUARIOS_SERVICE_URL:http://localhost:8081}
+    hoteis: ${HOTEIS_SERVICE_URL:http://localhost:8082}
+    voos: ${VOOS_SERVICE_URL:http://localhost:8083}

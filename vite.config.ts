@@ -4,8 +4,17 @@ import path from 'path';
 import {defineConfig, loadEnv} from 'vite';
 
 export default defineConfig(({ mode }) => {
-  const env = loadEnv(mode, process.cwd(), 'API_PROXY_');
-  const proxy = { '/api': { target: env.API_PROXY_TARGET || 'http://localhost:8080', changeOrigin: true } };
+  const env = loadEnv(mode, process.cwd(), '');
+  // O navegador continua chamando /api; o Vite encaminha cada rota ao microsserviço responsável.
+  const service = (name: string, port: number) => ({ target: env[`${name}_SERVICE_URL`] || `http://localhost:${port}`, changeOrigin: true });
+  const usuarios = service('USUARIOS', 8081);
+  const proxy = {
+    '/api/auth': usuarios,
+    '/api/clientes': usuarios,
+    '/api/hoteis': service('HOTEIS', 8082),
+    '/api/voos': service('VOOS', 8083),
+    '/api/reservas': service('RESERVAS', 8084),
+  };
   return {
     plugins: [react(), tailwindcss()],
     resolve: {
